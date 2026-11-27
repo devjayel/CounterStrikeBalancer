@@ -1,0 +1,16 @@
+# Visual Studio & .NET
+.vs/
+bin/
+obj/
+release/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+TestResults/
+*.log
